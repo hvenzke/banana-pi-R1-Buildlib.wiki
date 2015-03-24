@@ -1,1 +1,1 @@
-- kernel rebuild - wiki/banana-pi-R1-Buildlib-wiki
+- kernel rebuild - banana-pi-R1-Buildlib-wiki
