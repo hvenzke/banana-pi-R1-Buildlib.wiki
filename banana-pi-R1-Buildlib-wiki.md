@@ -8,7 +8,7 @@ LIB=/path/to/banana-pi-R1-Buildlib
 -  use $LIB/build_env.sh  to install depend software
 -  use $LIB/build_kernel.sh to create debian kernel pkg
 
-2.) update boot.scr
+2.) Backup /boot
  I Backup /boot 
 - mkdir /boot.save
 - cp -rp /boot/* /boot.save/
