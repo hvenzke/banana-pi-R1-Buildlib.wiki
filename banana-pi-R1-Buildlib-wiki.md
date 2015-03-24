@@ -4,8 +4,11 @@ This ImageLib focus are here for HEADLESS Banana PI R1 only with featger Rich ke
 
 LIB=/path/to/banana-pi-R1-Buildlib
 
+
 1.) kernel .deb pkg build 
+
 -  use $LIB/build_env.sh  to install depend software
+- copy $LIB/etc/kernel* to /etc/
 -  use $LIB/build_kernel.sh to create debian kernel pkg
 
 2.) Backup /boot
