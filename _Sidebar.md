@@ -1,0 +1,1 @@
+- kernel rebuild - https://github.com/hvenzke/banana-pi-R1-Buildlib/wiki/banana-pi-R1-Buildlib-wiki
